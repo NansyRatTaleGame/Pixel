@@ -1,0 +1,40 @@
+.cards{
+    display: flex;
+     justify-content: space-evenly;
+     margin-top: 180px;
+}
+.cards .card-1, .card-2, .card-3{
+   background: linear-gradient(
+    -77.8deg,
+    rgba(255, 218, 255, 1) 0%,
+    rgba(255, 247, 255, 1) 100%
+  );
+  border-radius: 41px;
+  width: 317px;
+  height: 441px;
+  text-align: center;
+  padding-top: 20px;
+  font-size: 32px;
+ 
+}
+
+.cards .card-1{
+     background: linear-gradient(
+    -77.8deg,
+    rgba(255, 218, 255, 1) 0%,
+    rgba(255, 247, 255, 1) 100%
+  );
+  border-radius: 41px;
+  width: 317px;
+  height: 441px;
+  text-align: center;
+  padding-top: 30px;
+  font-size: 32px;
+
+}
+
+.image-container{
+  display: flex;
+  justify-content: center;
+  
+}

@@ -1,0 +1,16 @@
+.home-container{
+   box-sizing: border-box;
+  background: #ffffff;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+  background-image: url("./backgroundCloud.png");
+ 
+  background-size:cover;
+  cursor: url("./SweetDefault.png") 2 2, default;
+  
+  
+ 
+ 
+ 
+}

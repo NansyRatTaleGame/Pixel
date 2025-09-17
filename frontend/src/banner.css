@@ -1,0 +1,43 @@
+
+
+
+.banner{
+    
+    width: 1277px;
+    height: 180px;
+    top: 450px;
+    margin-left: 8%;
+    display: flex;
+    
+    border-radius: 41px;
+    font-size: 50px;
+    justify-content: center;
+    
+  background: linear-gradient(
+    -77.8deg,
+    rgba(255, 218, 255, 1) 0%,
+    rgba(255, 247, 255, 1) 100%
+  );
+ 
+  
+  
+}
+
+
+
+.cat-image-container {
+  position: absolute;
+  
+   width: 105px;
+  height: 105px;
+  left: 235px; ;
+  top: 255px;
+  
+}
+
+.banner-content{
+ display: flex;
+ justify-content: center;  
+ align-items: center;  
+
+}

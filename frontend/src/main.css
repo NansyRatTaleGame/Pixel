@@ -1,0 +1,25 @@
+.textContainer{
+    display: flex;
+    height: 327px;
+    width: 786px;
+    flex-direction: column;
+
+}
+
+.main{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    width: auto;
+    background-color:transparent;
+    color: white;
+}
+
+.main h1{
+    font-size: 48px;
+}
+.main p{
+    font-size: 32px;
+}
